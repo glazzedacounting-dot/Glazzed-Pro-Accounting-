@@ -1,19 +1,19 @@
 {
-  "version": "2.0.9",
+  "notes": "Update to version 2.0.10.",
+  "pub_date": "2026-12-08T04:20:03Z",
   "platforms": {
-    "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScmIwZFFkb0hweGVOM2JScEpLWUhpQkxMaVMwLy9rUmRMbkcvelpGK1FIay9EeWdyQ0V3SFBWb3A3VmE5Vno4NzdPRysrT2xCQ2lHQXd2TFhlQmJRRysyQjk3MWx2bGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk0NjUxCWZpbGU6R2xhenplZFByb0FjY291bnRpbmdfMi4wLjlfeDY0X2VuLVVTLm1zaQpXUUdoNlNmMXh5RUhiaGJtZytaWDhLWlM0SlpwdlFTUFVUNDBkRU1NaitqRDBjUDhRTWRtMzdLS1JMU1E3ZUxianh2S2J5a08vOHM4YUNtNXFlKzVDZz09Cg==",
-      "url": "https://github.com/glazzedacounting-dot/Glazzed-Pro-Accounting-/releases/download/v2.0.9/GlazzedProAccounting_2.0.9_x64_en-US.msi"
-    },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScmIwZFFkb0hweGVOM2JScEpLWUhpQkxMaVMwLy9rUmRMbkcvelpGK1FIay9EeWdyQ0V3SFBWb3A3VmE5Vno4NzdPRysrT2xCQ2lHQXd2TFhlQmJRRysyQjk3MWx2bGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk0NjUxCWZpbGU6R2xhenplZFByb0FjY291bnRpbmdfMi4wLjlfeDY0X2VuLVVTLm1zaQpXUUdoNlNmMXh5RUhiaGJtZytaWDhLWlM0SlpwdlFTUFVUNDBkRU1NaitqRDBjUDhRTWRtMzdLS1JMU1E3ZUxianh2S2J5a08vOHM4YUNtNXFlKzVDZz09Cg==",
-      "url": "https://github.com/glazzedacounting-dot/Glazzed-Pro-Accounting-/releases/download/v2.0.9/GlazzedProAccounting_2.0.9_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScmIwZFFkb0hweFJkTHF5TE0rSGxmcVA5RTNxSlQ1c0RMOEluaFNxc0lWWml5a3JVeTMvYjhmKzU3RXFqZGxzaFpxTlZ3WXVEYTlja20rZ1VCT05PYjc5dEkwZVdOMmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAzNTgzCWZpbGU6R2xhenplZFByb0FjY291bnRpbmdfMi4wLjEwX3g2NF9lbi1VUy5tc2kKSXA3bkc5UHlZbXdlSWpPeHByNHZLbUNWa1BSVzZLbU5vb1Zaem52akxua1VNT0pkMGJIcEN2OFJHZnNmZnBRamJSd0FDOEVHVllJNFMwbGdkVVhOQlE9PQo=",
+      "url": "https://github.com/glazzedacounting-dot/Glazzed-Pro-Accounting-/releases/download/v2.0.10/GlazzedProAccounting_2.0.10_x64_en-US.msi"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScmIwZFFkb0hweFVVbTVvTHZKcDQwLzFsOGdqaGVLMFMxb1Mrb2Vnckk3UGYrNkF2VjJrZERlYldKTnZJTTBsZWZTRGZUbUVFRUh4Qmx5OHpXMEZDVmhnRmRGUllxSHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk0NjUxCWZpbGU6R2xhenplZFByb0FjY291bnRpbmdfMi4wLjlfeDY0LXNldHVwLmV4ZQo1OUxvN1J0aXFReGYyd2FYZ0RCRnJQd05WVmE0VS9NamV3ZFJFSjkrY2pBVzg5dFFrdjdVZ1MzMTR4c3IvL29zWklCSDdHM0UwT2NUQU0yYjBHOC9DQT09Cg==",
-      "url": "https://github.com/glazzedacounting-dot/Glazzed-Pro-Accounting-/releases/download/v2.0.9/GlazzedProAccounting_2.0.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScmIwZFFkb0hweFIzQjdzR05pZHl1QTNuZDZQQSt6ejFnZWdUTU5lZHRiOXdNSGVqNGt2VFR0M0I4S1duT2V2Y0xwalh6Z21iZEs0ZE5ERXo1dkR4UUZ1WGMvS0FlS2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAzNTgzCWZpbGU6R2xhenplZFByb0FjY291bnRpbmdfMi4wLjEwX3g2NC1zZXR1cC5leGUKdmdFZjR4SlUvczhOU1FCSG1IR2IxbXhLQ0RPVi95U05JdkZOQkhqLy84N2p4dDE2SjFFZDcySStJQ2R6WG1qNlpnREhBMlE2QjMyQWUvS21sS0MzQWc9PQo=",
+      "url": "https://github.com/glazzedacounting-dot/Glazzed-Pro-Accounting-/releases/download/v2.0.10/GlazzedProAccounting_2.0.10_x64-setup.exe"
+    },
+    "windows-x86_64-msi": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScmIwZFFkb0hweFJkTHF5TE0rSGxmcVA5RTNxSlQ1c0RMOEluaFNxc0lWWml5a3JVeTMvYjhmKzU3RXFqZGxzaFpxTlZ3WXVEYTlja20rZ1VCT05PYjc5dEkwZVdOMmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAzNTgzCWZpbGU6R2xhenplZFByb0FjY291bnRpbmdfMi4wLjEwX3g2NF9lbi1VUy5tc2kKSXA3bkc5UHlZbXdlSWpPeHByNHZLbUNWa1BSVzZLbU5vb1Zaem52akxua1VNT0pkMGJIcEN2OFJHZnNmZnBRamJSd0FDOEVHVllJNFMwbGdkVVhOQlE9PQo=",
+      "url": "https://github.com/glazzedacounting-dot/Glazzed-Pro-Accounting-/releases/download/v2.0.10/GlazzedProAccounting_2.0.10_x64_en-US.msi"
     }
   },
-  "notes": "Update to version 2.0.9.",
-  "pub_date": "2026-12-05T18:17:51Z"
+  "version": "2.0.10"
 }
